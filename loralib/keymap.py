@@ -144,6 +144,7 @@ CHECKPOINT_PREFIXES = [
     ("conditioner.embedders.1.model.", _open_clip("clip_g")),  # SDXL
     ("conditioner.embedders.0.model.", _open_clip("clip_g")),  # SDXL refiner
     ("text_encoders.", ""),  # SD3 and Flux all-in-one files
+    ("net.", "diffusion_model."),  # Anima
 ]
 # A file with none of these prefixes holds one bare model.
 NON_BARE_PREFIXES = tuple(p for p, _ in CHECKPOINT_PREFIXES) + (
